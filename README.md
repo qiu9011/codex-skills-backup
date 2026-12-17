@@ -17,3 +17,10 @@
 - [Anthropic Webapp Testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing)
 - [Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines)
 - [Superpowers](https://github.com/obra/superpowers)
+
+## Windows 11
+
+新增 Microsoft WinApp CLI 的 8 个 Skill，覆盖 WinUI 设计、项目搭建、开发循环、XAML 调试、故障排查与桌面 UI 测试。需要执行 winapp 命令时，按官方文档安装 WinApp CLI。
+
+- [微软官方仓库](https://github.com/microsoft/winappcli)
+- [WinApp CLI 文档](https://learn.microsoft.com/windows/apps/dev-tools/winapp-cli/)

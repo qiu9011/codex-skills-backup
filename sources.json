@@ -37,5 +37,20 @@
     "skills": [
       "webapp-testing"
     ]
+  },
+  {
+    "repository": "microsoft/winappcli",
+    "commit": "dd2cfba7742727cc186cdcd54ae690f76f7b42e0",
+    "license": "LICENSE",
+    "skills": [
+      "winui-design",
+      "winui-dev-workflow",
+      "winui-ui-testing",
+      "winapp-troubleshoot",
+      "winapp-ui-automation",
+      "winapp-setup",
+      "winui-devtools",
+      "winui-setup"
+    ]
   }
 ]

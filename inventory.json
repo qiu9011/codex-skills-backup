@@ -31,7 +31,15 @@
       "to-tickets",
       "ui-ux-pro-max",
       "web-design-guidelines",
-      "webapp-testing"
+      "webapp-testing",
+      "winapp-setup",
+      "winapp-troubleshoot",
+      "winapp-ui-automation",
+      "winui-design",
+      "winui-dev-workflow",
+      "winui-devtools",
+      "winui-setup",
+      "winui-ui-testing"
     ],
     "agents": [
       "adaptive",
