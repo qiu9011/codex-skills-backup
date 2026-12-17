@@ -1,0 +1,41 @@
+[
+  {
+    "repository": "mattpocock/skills",
+    "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+    "license": "LICENSE",
+    "skills": [
+      "grill-with-docs",
+      "domain-modeling",
+      "to-tickets",
+      "setup-matt-pocock-skills",
+      "grilling",
+      "grill-me"
+    ]
+  },
+  {
+    "repository": "cursor/plugins",
+    "commit": "21fd23b108e61ccfbc99f48a07a3168dbec8e052",
+    "license": "pstack/LICENSE",
+    "skills": [
+      "create-verification-skill",
+      "correct",
+      "in-your-own-words"
+    ]
+  },
+  {
+    "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "commit": "a998fdd65285114bf17fd79e608201307db60550",
+    "license": "LICENSE",
+    "skills": [
+      "ui-ux-pro-max"
+    ]
+  },
+  {
+    "repository": "anthropics/skills",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "license": "skills/webapp-testing/LICENSE.txt",
+    "skills": [
+      "webapp-testing"
+    ]
+  }
+]
